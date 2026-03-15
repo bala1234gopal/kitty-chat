@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kitty Chat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="card">
+      <div class="topbar">
+        <div class="brand">
+          <img src="assets/kitty.png" alt="Kitty" class="brand-avatar" />
+          <div>
+            <h1>Kitty Chat</h1>
+            <p class="subtitle">A cute talking chatbot 💗</p>
+          </div>
+        </div>
+
+        <button id="voiceToggle" class="top-btn">Voice: ON</button>
+      </div>
+
+      <div class="character-section">
+        <div class="character-wrap">
+          <img src="assets/kitty.png" alt="Kitty Character" class="character" id="characterImg" />
+          <div class="floating-hearts" id="heartBox"></div>
+        </div>
+
+        <div class="status-box">
+          <div class="status-title">Character says</div>
+          <div class="speech-bubble" id="characterStatus">
+            Hi cutie 💗 Talk to me...
+          </div>
+        </div>
+      </div>
+
+      <div class="chat-box" id="chatBox"></div>
+
+      <div class="controls">
+        <input
+          type="text"
+          id="userInput"
+          placeholder="Type your message..."
+          autocomplete="off"
+        />
+        <button id="sendBtn">Send</button>
+        <button id="micBtn">🎤</button>
+      </div>
+
+      <p class="hint">
+        Type a message or use the mic. The character replies in text and voice.
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
